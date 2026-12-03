@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fbf8fc">
+    <title>TeamFlow — Your team, in flow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <a class="brand" href="#" aria-label="TeamFlow dashboard">
+                <span class="brand-mark" aria-hidden="true">t</span>
+                <span>teamflow</span>
+            </a>
+
+            <div class="workspace-label">WORKSPACE</div>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+                <a href="#" class="nav-item active" data-page="Dashboard">
+                    <span class="nav-icon" aria-hidden="true">⌂</span>
+                    Dashboard
+                </a>
+
+                <a href="#" class="nav-item" data-page="My Tasks">
+                    <span class="nav-icon" aria-hidden="true">▤</span>
+                    My Tasks
+                </a>
+
+                <a href="#" class="nav-item" data-page="Projects">
+                    <span class="nav-icon" aria-hidden="true">▧</span>
+                    Projects
+                </a>
+
+                <a href="#" class="nav-item" data-page="My Team">
+                    <span class="nav-icon" aria-hidden="true">♧</span>
+                    My Team
+                </a>
+
+                <a href="#" class="nav-item" data-page="Calendar">
+                    <span class="nav-icon" aria-hidden="true">▦</span>
+                    Calendar
+                </a>
+
+                <a href="#" class="nav-item" data-page="Statistics">
+                    <span class="nav-icon" aria-hidden="true">⌁</span>
+                    Statistics
+                </a>
+            </nav>
+
+            <!-- Sidebar Bottom -->
+            <div class="sidebar-bottom">
+
+                <div class="sidebar-note">
+                    <span class="note-sparkle" aria-hidden="true">✦</span>
+                    <p>A little progress each day adds up to big results.</p>
+                    <span class="note-caption">YOUR DAILY REMINDER</span>
+                </div>
+
+                <a href="#" class="nav-item" data-page="Settings">
+                    <span class="nav-icon" aria-hidden="true">⚙</span>
+                    Settings
+                </a>
+
+                <a href="#" class="nav-item" data-page="Profile">
+                    <span class="nav-icon" aria-hidden="true">♡</span>
+                    Profile
+                </a>
+
+                <div class="sidebar-profile">
+                    <div class="avatar avatar-small">A</div>
+
+                    <div>
+                        <strong>Aljwhara Abdullah</strong>
+                        <span>Personal workspace</span>
+                    </div>
+
+                    <span class="profile-more" aria-hidden="true">···</span>
+                </div>
+
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="top-header">
+
+                <div class="mobile-brand">
+                    <span class="brand-mark" aria-hidden="true">t</span>
+                    teamflow
+                </div>
+
+                <div class="breadcrumbs">
+                    <span>Workspace</span>
+                    <span class="crumb-divider">/</span>
+                    <h1 id="page-title">Dashboard</h1>
+                </div>
+
+                <div class="header-actions">
+
+                    <button
+                        class="icon-button notification-button"
+                        type="button"
+                        aria-label="Notifications">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>
+                        </svg>
+
+                        <span class="notification-dot"></span>
+                    </button>
+
+                    <div class="header-user">
+
+                        <div class="avatar">A</div>
+
+                        <div class="header-user-copy">
+                            <strong>Aljwhara Abdullah</strong>
+                            <span>Workspace owner</span>
+                        </div>
+
+                        <span class="chevron" aria-hidden="true">⌄</span>
+
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dynamic Page Content -->
+            <section
+                id="page-content"
+                class="page-content"
+                aria-live="polite">
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>
